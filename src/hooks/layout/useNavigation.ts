@@ -46,22 +46,26 @@ const validRoutes = [
   'projects',
   'vacancies',
   'awards',
-  'login',
-  'register',
-  'dashboard',
-  'admin-dashboard',
-  'professor-dashboard',
-  'student-dashboard',
-  'publication-form',
-  'event-form',
-  'project-form',
-  'member-form',
-  'research-form',
-  'teaching-form',
-  'award-form',
-  'vacancy-form',
-  'user-settings-form',
-  'admin-management-form',
+  ...(import.meta.env.MODE === 'pages'
+    ? []
+    : [
+        'login',
+        'register',
+        'dashboard',
+        'admin-dashboard',
+        'professor-dashboard',
+        'student-dashboard',
+        'publication-form',
+        'event-form',
+        'project-form',
+        'member-form',
+        'research-form',
+        'teaching-form',
+        'award-form',
+        'vacancy-form',
+        'user-settings-form',
+        'admin-management-form',
+      ]),
 ];
 
 // Configuration des protections de routes
@@ -122,7 +126,8 @@ const updateBrowserHistory = (page: string) => {
 
 // Handle browser back/forward buttons
 const handlePopState = (event: PopStateEvent) => {
-  const page = event.state?.page ?? 'home';
+  const page =
+    event.state?.page ?? (window.location.pathname.split('/')[1] || 'home');
   if (validRoutes.includes(page)) {
     currentPage.value = page;
   }
@@ -143,7 +148,7 @@ const initializeNavigation = () => {
   window.addEventListener('popstate', handlePopState);
 
   // Set initial page from URL
-  const path = window.location.pathname;
+  const path = window.location.pathname.replace(/\/$/, '') || '/';
   const page = path === '/' ? 'home' : path.slice(1);
 
   if (validRoutes.includes(page)) {

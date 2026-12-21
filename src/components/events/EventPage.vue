@@ -171,7 +171,7 @@ const emptyStateConfig = computed(() => {
 // Results text
 const resultsText = computed(() => {
   const count = currentEvents.value.length;
-  if (count === 0) return `0 ${t.value.events.results.event}`;
+  if (count === 0) return `0 ${t.value.events.results.events}`;
   if (count === 1) return `1 ${t.value.events.results.event}`;
   return `${count} ${t.value.events.results.events}`;
 });

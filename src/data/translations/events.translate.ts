@@ -1,6 +1,6 @@
 export interface EventsTranslations {
   stats: any;
-  results: any;
+  results: { event: string; events: string };
   pageTitle: string;
   pageSubtitle: string;
   statistics: {
@@ -105,7 +105,7 @@ export const eventsTranslations: EventsTranslationDict = {
       noPastMessage: 'Essayez de modifier vos filtres.',
     },
     stats: 'Statistiques',
-    results: 'Résultats',
+    results: { event: 'événement', events: 'événements' },
   },
   en: {
     pageTitle: 'Events & News',
@@ -156,6 +156,6 @@ export const eventsTranslations: EventsTranslationDict = {
       noPastMessage: 'Try modifying your filters.',
     },
     stats: 'Statistics',
-    results: 'Results',
+    results: { event: 'event', events: 'events' },
   },
 } as const;

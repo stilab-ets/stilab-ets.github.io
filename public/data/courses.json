@@ -1,0 +1,54 @@
+[
+  {
+    "code": "MGL804",
+    "id": "MGL804",
+    "title": "Software Maintenance",
+    "level": "GRD",
+    "year": 2021,
+    "semester": "W",
+    "url": "https://www.etsmtl.ca/etudes/cours/MGL804",
+    "teacher": {
+      "first_name": "Ali",
+      "last_name": "Ouni"
+    }
+  },
+  {
+    "code": "LOG530",
+    "id": "LOG530",
+    "title": "Software Reengineering",
+    "level": "UGR",
+    "year": 2021,
+    "semester": "W",
+    "url": "https://www.etsmtl.ca/etudes/cours/LOG530",
+    "teacher": {
+      "first_name": "Ali",
+      "last_name": "Ouni"
+    }
+  },
+  {
+    "code": "LOG100",
+    "id": "LOG100",
+    "title": "Programming in Software Engineering",
+    "level": "UGR",
+    "year": 2020,
+    "semester": "F",
+    "url": "https://www.etsmtl.ca/etudes/cours/LOG100",
+    "teacher": {
+      "first_name": "Ali",
+      "last_name": "Ouni"
+    }
+  },
+  {
+    "code": "MGL843",
+    "id": "MGL843",
+    "title": "Advanced Topics in Software Design",
+    "level": "GRD",
+    "year": 2019,
+    "semester": "F",
+    "url": "https://www.etsmtl.ca/etudes/cours/MGL843",
+    "teacher": {
+      "first_name": "Ali",
+      "last_name": "Ouni"
+    }
+  }
+]

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const showAccount = import.meta.env.MODE !== 'pages';
 import LogoButton from './header/LogoButton.vue';
 import NavItems from './header/NavItems.vue';
 import MobileMenuToggle from './header/MobileMenuToggle.vue';
@@ -85,6 +86,7 @@ const handleUserLogout = () => {
 
         <!-- User Profile - visible on desktop only -->
         <UserProfile
+          v-if="showAccount"
           class="hidden xl:flex"
           :user="user"
           @navigate="handleUserNavigation"
@@ -105,6 +107,7 @@ const handleUserLogout = () => {
     >
       <!-- User Profile Mobile -->
       <UserProfile
+        v-if="showAccount"
         :user="user"
         :is-mobile="true"
         @navigate="handleUserNavigation"

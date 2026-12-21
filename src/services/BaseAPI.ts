@@ -84,6 +84,16 @@ export abstract class BaseAPI {
     options: RequestInit = {},
     includeAuth: boolean = true
   ): Promise<ApiResponse<T>> {
+    if (import.meta.env.MODE === 'pages') {
+      const match = /^\/api\/([a-z]+)$/.exec(endpoint);
+      if (options.method !== 'GET' || !match) {
+        throw new Error('Unavailable on the public site');
+      }
+      const response = await fetch(`/data/${match[1]}.json`);
+      if (!response.ok) throw new Error(`Could not load ${match[1]}`);
+      return { data: await response.json(), status: response.status };
+    }
+
     const url = `${this.baseURL}${endpoint}`;
 
     const requestOptions: RequestInit = {

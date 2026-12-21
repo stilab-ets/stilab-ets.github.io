@@ -41,6 +41,7 @@ class AuthMiddleware {
   }
 
   async initialize(): Promise<void> {
+    if (import.meta.env.MODE === 'pages') return;
     this.state.isLoading.value = true;
 
     try {

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "member-0",
+    "last_name": "Ouni",
+    "first_name": "Ali",
+    "role": "PRO",
+    "status": "active",
+    "biography": ""
+  },
+  {
+    "id": "member-1",
+    "last_name": "Begoug",
+    "first_name": "Mahi",
+    "role": "PHD",
+    "status": "active",
+    "biography": "PhD, 2023 - current"
+  },
+  {
+    "id": "member-2",
+    "last_name": "Khelifi",
+    "first_name": "Syrine",
+    "role": "PHD",
+    "status": "active",
+    "biography": "PhD, 2024 - current (co-supervided with Dr. Hassan)"
+  },
+  {
+    "id": "member-3",
+    "last_name": "Brahmi",
+    "first_name": "Zaki",
+    "role": "PHD",
+    "status": "active",
+    "biography": "PhD, 2025 - current (co-supervided with Dr. Sayagh)"
+  },
+  {
+    "id": "member-4",
+    "last_name": "Khelifi",
+    "first_name": "Jasem",
+    "role": "PHD",
+    "status": "active",
+    "biography": "Ph.D, 2024 - current"
+  },
+  {
+    "id": "member-5",
+    "last_name": "Oukhay",
+    "first_name": "Issam",
+    "role": "PHD",
+    "status": "active",
+    "biography": "PhD, 2025 - current"
+  },
+  {
+    "id": "member-6",
+    "last_name": "Ghorab",
+    "first_name": "Mostafa Anouar",
+    "role": "PHD",
+    "status": "active",
+    "biography": "PhD, 2025 - current (co-supervided with Dr. Saied, Univ. Laval)"
+  },
+  {
+    "id": "member-7",
+    "last_name": "Batoun",
+    "first_name": "Mohamed Amine",
+    "role": "MSC",
+    "status": "active",
+    "biography": "MSc, 2022 - current (co-supervided with Dr. Sayagh)"
+  },
+  {
+    "id": "member-8",
+    "last_name": "Hassi",
+    "first_name": "Zakaria",
+    "role": "MSC",
+    "status": "active",
+    "biography": "M.Ing., 2025 - current"
+  },
+  {
+    "id": "member-9",
+    "last_name": "Fares",
+    "first_name": "Mohamed Aymen",
+    "role": "MSC",
+    "status": "active",
+    "biography": "M.Ing., 2025 - current"
+  },
+  {
+    "id": "member-10",
+    "last_name": "Bessghaier",
+    "first_name": "Narjes",
+    "role": "PHD",
+    "status": "inactive",
+    "biography": "PhD, 2025, (co-supervided with Dr. Sayagh)"
+  },
+  {
+    "id": "member-11",
+    "last_name": "Chouchen",
+    "first_name": "Moataz",
+    "role": "PHD",
+    "status": "inactive",
+    "biography": "PhD, 2024, Now Assistant Professor at Concordia University"
+  },
+  {
+    "id": "member-12",
+    "last_name": "Almarimi",
+    "first_name": "Nuri",
+    "role": "PHD",
+    "status": "inactive",
+    "biography": "PhD, 2023. Now Postdoctoral researcher at the University of Saskatchewan."
+  },
+  {
+    "id": "member-13",
+    "last_name": "Saidani",
+    "first_name": "Islem",
+    "role": "PHD",
+    "status": "inactive",
+    "biography": "PhD, 2022. Now Data engineer at LGS, an IBM Company"
+  },
+  {
+    "id": "member-14",
+    "last_name": "Daagi",
+    "first_name": "Marwa",
+    "role": "PHD",
+    "status": "inactive",
+    "biography": "PhD, 2021. Now Assistant Professor at CESI engineering school, Pau, France."
+  },
+  {
+    "id": "member-15",
+    "last_name": "Mebarki",
+    "first_name": "Chemseddine",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2023. Now Software Anayst at Banque Nationale"
+  },
+  {
+    "id": "member-16",
+    "last_name": "Kinalendele",
+    "first_name": "Nathan Babaka",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2024. Now Software Engineer at American Iron & Metal (AIM)"
+  },
+  {
+    "id": "member-17",
+    "last_name": "Tchagwo",
+    "first_name": "Jack Rayane Djapa",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2023. Now Software Developer at Generix Group North America"
+  },
+  {
+    "id": "member-18",
+    "last_name": "Rabbouh",
+    "first_name": "Yassine",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2023. Now Software Analyst at Desjardins"
+  },
+  {
+    "id": "member-19",
+    "last_name": "Mbouga",
+    "first_name": "Wilfried Nkouekam",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022. Now Software Engineer at Famic Technologies"
+  },
+  {
+    "id": "member-20",
+    "last_name": "Abassi",
+    "first_name": "Hinda",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022."
+  },
+  {
+    "id": "member-21",
+    "last_name": "Charara",
+    "first_name": "Lea",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022. Now Full Stack Developer at Hubelia"
+  },
+  {
+    "id": "member-22",
+    "last_name": "Kredly",
+    "first_name": "Mohamad",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022"
+  },
+  {
+    "id": "member-23",
+    "last_name": "Ibrahim",
+    "first_name": "Abdelkerim Haroun",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022. Now software engineer at ABB Canada"
+  },
+  {
+    "id": "member-24",
+    "last_name": "Diarra",
+    "first_name": "Bayes",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021. Now Software developer at Ministère de la santé et des services sociaux (MSSS), Quebec"
+  },
+  {
+    "id": "member-25",
+    "last_name": "Skalli",
+    "first_name": "Mohamed Larbi",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021. Now Software developer at COGITO Coatching"
+  },
+  {
+    "id": "member-26",
+    "last_name": "Benmesbah",
+    "first_name": "Mahar",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2020. Now Software engineer at Berger-Levrault North America"
+  },
+  {
+    "id": "member-27",
+    "last_name": "Akrour",
+    "first_name": "Massiwen",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021. Now Software engineer at Intact Insurance"
+  },
+  {
+    "id": "member-28",
+    "last_name": "Harouni",
+    "first_name": "Moulay Taieb Alaoui",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021. Now Data Engineer at Bombardier"
+  },
+  {
+    "id": "member-29",
+    "last_name": "Alami",
+    "first_name": "Soufiane",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021. Now Software Analyst at Desjardins"
+  },
+  {
+    "id": "member-30",
+    "last_name": "Felfoul",
+    "first_name": "Mustapha",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022. Now Software analyst at Purkinje"
+  },
+  {
+    "id": "member-31",
+    "last_name": "Alexandre",
+    "first_name": "Richardson",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2022. Now Full Stack Developer at Ordigraphe inc."
+  },
+  {
+    "id": "member-32",
+    "last_name": "Hamdi",
+    "first_name": "Oumayma",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "MSc., 2021. Now Software engineer at ALTEN Canada"
+  },
+  {
+    "id": "member-33",
+    "last_name": "Chahid",
+    "first_name": "Ilyas",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021. Now Full Stack developer at Koolskools"
+  },
+  {
+    "id": "member-34",
+    "last_name": "Noah",
+    "first_name": "Aurélien Jefferson Olongo Onana",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing., 2021."
+  },
+  {
+    "id": "member-35",
+    "last_name": "Alezy",
+    "first_name": "Francener",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing. 2020, Now Senior Software Web Developer at Cubeler Business Hub"
+  },
+  {
+    "id": "member-36",
+    "last_name": "Hernandez",
+    "first_name": "Miguel Gonzales",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing. 2020. Now software analyst at TELUS."
+  },
+  {
+    "id": "member-37",
+    "last_name": "Thabet",
+    "first_name": "Yacine",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing. 2019, Now PhD student."
+  },
+  {
+    "id": "member-38",
+    "last_name": "Bani",
+    "first_name": "Safouane",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing. 2019, Now Web designer at 8P Design."
+  },
+  {
+    "id": "member-39",
+    "last_name": "Boukharata",
+    "first_name": "Sabrine",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "MSc, 2019. Now Software Analyst at GIRO"
+  },
+  {
+    "id": "member-40",
+    "last_name": "Jebali",
+    "first_name": "Bechir",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Ing. 2019, Now software analyst at the Ministry of MIDI, Quebec."
+  },
+  {
+    "id": "member-41",
+    "last_name": "Ujihara",
+    "first_name": "Naoya",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Eng., 2016. Now Software analyst at NTT Japan"
+  },
+  {
+    "id": "member-42",
+    "last_name": "Hachicha",
+    "first_name": "Farah",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Sc., Summer 2023"
+  },
+  {
+    "id": "member-43",
+    "last_name": "Nasri",
+    "first_name": "Jouhaina",
+    "role": "MSC",
+    "status": "inactive",
+    "biography": "M.Sc., Summer 2023"
+  }
+]

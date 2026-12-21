@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const allowInterest = import.meta.env.MODE !== 'pages';
 import { useLanguage } from '@/composables/useLanguage';
 import type { Project } from '@/services/MainAPI';
 import Card from '@/ui/Card.vue';
@@ -190,7 +191,7 @@ const showInterest = () => {
       </div>
       <div class="flex space-x-2">
         <Button
-          v-if="project.status === 'available'"
+          v-if="allowInterest && project.status === 'available'"
           size="sm"
           class="hover:cursor-pointer"
           @click="showInterest"

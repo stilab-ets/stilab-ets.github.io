@@ -110,7 +110,10 @@ const getAwardYear = (award: ExtendedAward): number => {
               </h3>
 
               <!-- Recipient -->
-              <div class="flex items-center mb-2">
+              <div
+                v-if="award.recipients?.length"
+                class="flex items-center mb-2"
+              >
                 <svg
                   class="h-4 w-4 text-gray-500 mr-1"
                   fill="none"

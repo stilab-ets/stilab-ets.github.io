@@ -236,7 +236,7 @@ const filters = computed(() => {
 // Results text
 const resultsText = computed(() => {
   const count = filteredAwards.value.length;
-  const results = t.value?.awards?.results;
+  const results = t.value?.awards?.filters;
 
   if (!results) {
     if (count === 0) return '0 awards';

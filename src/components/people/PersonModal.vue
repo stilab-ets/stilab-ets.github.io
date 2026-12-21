@@ -45,7 +45,7 @@ const getStatusLabel = (isActive: boolean) => {
       <div class="flex items-center justify-between pb-4 border-b">
         <div class="flex items-center">
           <img
-            :src="member.image_url || '/default-profile.png'"
+            :src="member.image_url || '/default-profile.svg'"
             :alt="`${member.first_name} ${member.last_name}`"
             class="h-20 w-20 rounded-full object-cover"
           />

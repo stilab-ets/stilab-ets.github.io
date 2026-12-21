@@ -25,7 +25,7 @@ const getStatusLabel = (status: string | null) => {
   <Card variant="hover" :clickable="true" @click="openModal">
     <div class="flex items-center mb-4">
       <img
-        :src="member.image_url || '/default-profile.png'"
+        :src="member.image_url || '/default-profile.svg'"
         :alt="`${member.first_name} ${member.last_name}`"
         class="h-16 w-16 rounded-full object-cover flex-shrink-0"
       />
