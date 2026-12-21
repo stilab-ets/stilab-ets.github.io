@@ -170,8 +170,7 @@ const copyBibtex = async () => {
         <pre
           v-if="showBibtex"
           class="mt-2 p-3 bg-gray-100 rounded text-xs whitespace-pre-wrap font-mono overflow-x-auto"
-          >{{ generatedBibtex }}</pre
-        >
+          >{{ generatedBibtex }}</pre>
       </div>
 
       <!-- Action Links -->
